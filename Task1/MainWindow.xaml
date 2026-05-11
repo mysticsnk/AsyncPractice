@@ -1,0 +1,54 @@
+﻿<Window x:Class="Task1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Task1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="5*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        
+        <TextBox x:Name="InputTextBox" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"></TextBox>
+        <Button x:Name="AnalyzeTextButton" Grid.Row="1" Grid.Column="0" Click="AnalyzeTextButton_OnClickAsync" Background="LightGreen">Analyze text</Button>
+        <Button x:Name="CancelAnalysisButton" Grid.Row="1" Grid.Column="1" Click="CancelAnalysisButton_OnClick" Background="LightCoral">Cancel Analysis</Button>
+        
+        <Grid Grid.Row="2" Column="0" RowSpan="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+            </Grid.RowDefinitions>
+            
+            <CheckBox x:Name="ShowSentencesCheckBox" Grid.Row="0">Show sentences</CheckBox>
+            <CheckBox x:Name="ShowCharactersCheckBox" Grid.Row="1">Show characters</CheckBox>
+            <CheckBox x:Name="ShowWordsCheckBox" Grid.Row="2">Show words</CheckBox>
+            <CheckBox x:Name="ShowQuestionSentencesCheckBox" Grid.Row="3">Show question sentences</CheckBox>
+            <CheckBox x:Name="ShowExclamationSentencesCheckBox" Grid.Row="4">Show exclamation sentences</CheckBox>
+        </Grid>
+        
+        <Grid Grid.Row="2" Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+            </Grid.RowDefinitions>
+            
+            <RadioButton x:Name="ScreenRadio" Content="Show on screen" Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center"></RadioButton>
+            <RadioButton x:Name="FileRadio" Content="Save to file" Grid.Row="1" HorizontalAlignment="Center"  VerticalAlignment="Center"></RadioButton>
+        </Grid>
+        
+        
+    </Grid>
+</Window>
